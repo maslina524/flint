@@ -7,7 +7,7 @@ fn eq_with_c() {
         safe fn helper__frame_address_three() -> *mut c_void;
         safe fn helper__frame_address_five() -> *mut c_void;
     }
-    
+
     let my_ptr = flint_builtin::frame_address::<0>();
     let orig_ptr = helper__frame_address_zero().cast();
     assert_eq!(my_ptr, orig_ptr);

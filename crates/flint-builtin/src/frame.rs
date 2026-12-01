@@ -1,6 +1,9 @@
 use core::arch::naked_asm;
 
-#[allow(clippy::doc_markdown, reason = "clippy gives bad suggestions on how to format md")]
+#[allow(
+    clippy::doc_markdown,
+    reason = "clippy gives bad suggestions on how to format md"
+)]
 #[doc = include_str!("../docs/frame_address.md")]
 #[must_use]
 #[unsafe(naked)]

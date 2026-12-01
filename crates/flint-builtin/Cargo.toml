@@ -7,6 +7,7 @@ authors.workspace = true
 repository.workspace = true
 
 [dependencies]
+flint-sync = { path = "../flint-sync" }
 
 [lints]
 workspace = true
