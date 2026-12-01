@@ -8,6 +8,7 @@ members = [
     "crates/flint-common",
     "crates/flint-wtf8",
     "crates/flint-libc",
+    "crates/flint-builtin",
 ]
 
 default-members = ["crates/flint"]

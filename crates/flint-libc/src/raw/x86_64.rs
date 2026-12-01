@@ -4,6 +4,8 @@ use core::arch::asm;
 pub enum Table {
     Write = 1,
     Close = 3,
+    Mmap = 9,
+    Munmap = 11,
     Fcntl = 72,
     OpenAt = 257,
 }
